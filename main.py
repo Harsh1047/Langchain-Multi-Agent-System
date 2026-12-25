@@ -1,3 +1,4 @@
-from src.tools.tools import web_search
+from src.tools.tools import web_search, scrape_url
 
-web_search.invoke("Latest news on AI")
+result = scrape_url.invoke("http://reddit.com/r/artificial")
+print(result)
